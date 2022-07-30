@@ -1,0 +1,2 @@
+Q1: Why does Synthesizer V (SV) opt X-SAMPA for Mandarin Chinese, but easier comprehensible forms for English and Japanese?
+A1: SV is developed by Chinese software engineer Kanru Hua who founded Dreamtonis to maintain it. Hua is native to Mandarin Chinese.
